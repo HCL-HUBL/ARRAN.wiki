@@ -59,8 +59,6 @@ The mandatory options to change are:
  - *genome_build*: must be either "hg19" or "hg38"
  - *trait_type*: must be either "binary" or "quantitative"
 
-Refer to the config page of this wiki to get detailed information about all the available options in ARRAN.nf.
-
 ```shell
 cd /path/to/ARRAN/
 
@@ -71,3 +69,6 @@ cp confs/arran_default.conf confs/myproject_arran.conf
 
 nextflow run ARRAN.nf -c confs/myproject_arran.conf
 ```
+
+> [!important]
+> The default options might not be suitable for your project, refer to the config page of this wiki to get detailed information about all the available options in ARRAN.nf.
