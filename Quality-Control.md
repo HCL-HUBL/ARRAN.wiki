@@ -1,6 +1,4 @@
-# Quality Control
-
-## Preprocessing:
+# Preprocessing:
 
 First, ARRAN preprocesses the input plink files to:
 
@@ -8,7 +6,7 @@ First, ARRAN preprocesses the input plink files to:
 
 2. Split the PAR regions of chrX and Y into a separate chromosome (see option [--split-x](https://www.cog-genomics.org/plink/1.9/data#split_x) from plink). The PAR regions will be treated as autosomes in the association tests.
 
-## Basic QC:
+# Basic QC:
 
 Then ARRAN performs standard GWAS quality control:
 
@@ -22,7 +20,7 @@ Then ARRAN performs standard GWAS quality control:
 
  - Produce the eigenvectors and eigenvalues of the [genomic PCA](https://github.com/HCL-HUBL/ARRAN/wiki/4.-Step%E2%80%90by%E2%80%90step-tutorial#principal-component-analysis)
 
-## Extreme heterozygosity:
+# Extreme heterozygosity:
 
 Individuals with extreme heterozygosity levels are usually removed from GWAS analyses, to avoid biases due to consanguinity (low het. levels) and library preparation (high het. levels.). In ARRAN, samples outside 3 standard deviations for the cohort's mean can be removed from the analysis, depending on the value set for [qc_hetfilter](https://github.com/HCL-HUBL/ARRAN/wiki/3.-The-Config#qc-options):
 
@@ -43,8 +41,7 @@ The distribution of the F coefficients in the cohort is plotted by ARRAN as part
 
 <img width="720" height="720" alt="Heterozygosity plot representing the distribution of the F coeff in a cohort." src="https://github.com/HCL-HUBL/ARRAN/blob/main/images/heterozygosity_plot.png"/>
 
-## Principal Component Analysis:
-
+# Principal Component Analysis:
 
 ARRAN uses the [--pca](https://www.cog-genomics.org/plink/1.9/strat#pca) argument from plink to compute a Principal Component Analysis (PCA). This serves two purposes:
 
